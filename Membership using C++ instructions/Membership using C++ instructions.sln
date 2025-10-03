@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32825.248
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Membership using C++ instructions", "Membership using C++ instructions.vbproj", "{AC78C53D-E8BF-4261-84DE-34A2DC83E1CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC78C53D-E8BF-4261-84DE-34A2DC83E1CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC78C53D-E8BF-4261-84DE-34A2DC83E1CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC78C53D-E8BF-4261-84DE-34A2DC83E1CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC78C53D-E8BF-4261-84DE-34A2DC83E1CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EC183810-FA45-4B07-A27E-7E89C1EBEE3C}
+	EndGlobalSection
+EndGlobal

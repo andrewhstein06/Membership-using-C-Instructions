@@ -1,0 +1,13 @@
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\bin\Debug\Membership using C++ instructions.exe.config
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\bin\Debug\Membership using C++ instructions.exe
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\bin\Debug\Membership using C++ instructions.pdb
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\bin\Debug\Membership using C++ instructions.xml
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\obj\Debug\Membership using C++ instructions.vbproj.AssemblyReference.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\obj\Debug\Membership using C++ instructions.vbproj.SuggestedBindingRedirects.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\obj\Debug\Membership_using_C___instructions.Form1.resources
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\obj\Debug\Membership_using_C___instructions.Resources.resources
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\obj\Debug\Membership using C++ instructions.vbproj.GenerateResource.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\obj\Debug\Membership using C++ instructions.vbproj.CoreCompileInputs.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\obj\Debug\Membership using C++ instructions.exe
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\obj\Debug\Membership using C++ instructions.xml
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\Membership using C++ instructions\obj\Debug\Membership using C++ instructions.pdb
